@@ -509,7 +509,7 @@ function IndustryRotation() {
           <h3 className="display-medium mt-5 text-3xl">{industry.name}</h3>
           <p className="mt-5 leading-7 text-muted-foreground">{industry.context}</p>
           <p className="mt-5 text-xs text-muted-foreground">
-            General analytical context. These are potential channels, not claims about today's
+            General context on what tends to move this industry. It doesn't explain today's
             performance.
           </p>
         </div>

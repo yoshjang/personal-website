@@ -9,11 +9,13 @@ const ROLES = [
     role: "M&A Analyst",
     when: "Summer 2026",
     summary:
-      "Buy-side advisory for two lower-middle-market clients, about $5M enterprise value each: a specialty food manufacturer and a commercial label-printing company. Names withheld for confidentiality.",
+      "Buy-side advisory for two lower-middle-market clients, a specialty food manufacturer and a commercial label-printing company, each looking at acquisitions of about $5M enterprise value.",
     points: [
+      "Built an Airtable and Claude sourcing workflow that the firm adopted, then handed ownership and a how-to guide to the managing partner",
       "Sourced about 30 acquisition targets that received serious review",
-      "Built an Airtable and Claude sourcing workflow that the firm adopted",
-      "Prepared a tax-return summary for a regional commercial printing company, used in live diligence",
+      "Prepared a tax-return summary, historical financials, comps, and precedents on a commercial printing target. That acquisition has since closed",
+      "Built a three-statement model and EBITDA bridge for a specialty-food target",
+      "Found and verified 30 banker contacts at 10 food-sector firms by hand when automated research came back unreliable",
     ],
     tools: [
       "Airtable",
@@ -33,12 +35,12 @@ const ROLES = [
     role: "Venture Capital Analyst",
     when: "Summer 2026",
     summary:
-      "Investor communications, a website redesign, and support for a Satelytics capital raise or sale at a Midwest technology venture fund.",
+      "At a Midwest technology venture fund, he wrote investor reports, rebuilt the fund's website, and helped portfolio company Satelytics choose a bank for a possible capital raise or sale.",
     points: [
-      "Wrote much of the Q1 2026 investor report sent to about 50 limited partners",
-      "Covered Cycle, 7Signal, Astronomer, Enosix, and Satelytics",
-      "Built the CoreNetwork Fund website with Astro and Tailwind CSS",
-      "Comparable-transaction and investment-bank research",
+      "Wrote most of the Q1 and Q2 2026 investor reports, sent to 40+ limited partners and covering Cycle, 7Signal, Astronomer, Enosix, and Satelytics",
+      "Rebuilt Satelytics' P&L with formulas, built its 2023 to 2025 cash flow statements, and flagged a double-counted D&A add-back in an advisor's EBITDA",
+      "Compared the three finalist banks on buyer reach, valuation views, and fees, and presented the comparison to the founding partner",
+      "Rebuilt the fund's website with Astro and Tailwind CSS, deployed it, and documented how future interns can update it",
     ],
     tools: ["Investor reporting", "Comparable transactions", "Astro", "Tailwind CSS"],
   },
@@ -56,13 +58,12 @@ export function Finance({ index = "06" }: { index?: string }) {
           Two analyst seats, <span className="text-gradient">Summer 2026</span>.
         </>
       }
-      lede="An M&A advisory firm and a venture fund, both in Summer 2026. Sourcing, diligence support, investor reporting, and research."
+      lede="He worked at an M&A advisory firm and a venture fund at the same time, then kept helping both remotely after his in-person work ended in August."
       glowX="50%"
       glowY="0%"
     >
       <p className="mb-5 max-w-2xl text-[0.85rem] leading-relaxed text-muted-foreground">
-        Client and target names are anonymized here out of confidentiality; the work itself is
-        described exactly as it happened.
+        Wood Creek's client and target names are left out for confidentiality.
       </p>
       <div className="prototype-roles grid gap-5 lg:grid-cols-2">
         {ROLES.map((r, i) => (

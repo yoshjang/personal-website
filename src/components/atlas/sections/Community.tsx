@@ -1,4 +1,4 @@
-import { BookOpen, Church, HeartHandshake, Landmark, Sprout, Users } from "lucide-react";
+import { BookOpen, Church, HeartHandshake, Landmark, Sprout, Users, Zap } from "lucide-react";
 import { photos } from "../photos";
 import { DetailCard, Figure, Reveal, Section } from "../ui";
 
@@ -10,7 +10,7 @@ export function Community({ index = "05" }: { index?: string }) {
       index={index}
       kicker="Leadership and community"
       title="Student organizations at Duke, and the work that started in Toledo."
-      lede="Operations and membership work in three student organizations at Duke, a nonprofit STEM program at home, and years of service at church."
+      lede="At Duke he sources energy startups, runs operations for a student organization, and helps recruit new members for a business fraternity. Before that, he spent years helping run a STEM program for kids in Toledo and serving at church."
       glowX="85%"
       glowY="10%"
     >
@@ -22,12 +22,27 @@ export function Community({ index = "05" }: { index?: string }) {
         <div className="grid grid-cols-[minmax(0,1fr)] gap-4">
           <Reveal delay={0}>
             <DetailCard
+              icon={Zap}
+              tone="lime"
+              title="Duke Impact Investing Group"
+              role="Energy Team analyst"
+              meta="Since September 2026"
+              summary="Sources early-stage energy companies for the team to evaluate."
+              details={[
+                "Emailed more than 30 companies and called more than 10 founders",
+                "Sourced three of the four companies picked for second-round evaluation",
+                "Sourced Libra Robotics, the company the team chose for its investment memo and pitch",
+              ]}
+            />
+          </Reveal>
+          <Reveal delay={35}>
+            <DetailCard
               icon={Users}
               tone="blue"
               title="Asian Leadership Initiative"
               role="VP of Operations"
               meta="Since April 2026"
-              summary="Operations lead for the student organization."
+              summary="Helped turn the group into an officially recognized Duke organization, then built up its membership."
               details={[
                 "Helped secure official student-club status",
                 "Recruited more than 40 members",
@@ -43,11 +58,9 @@ export function Community({ index = "05" }: { index?: string }) {
               title="Alpha Kappa Psi"
               role="New-Member Committee"
               meta="Since February 2026"
-              summary="Case work and recruiting for the professional business fraternity."
+              summary="Pitch work and new-member recruiting for the professional business fraternity."
               details={[
-                "Worked on a CVS equity recommendation",
-                "Worked on a PepsiCo and Celsius M&A case",
-                "Worked on a campus food startup",
+                "Pitched a CVS equity recommendation, a PepsiCo and Celsius acquisition case, and a campus food startup to a judge panel",
                 "Helped select a 20-member pledge class from more than 200 rushees",
                 "Expanded new-member programming",
               ]}
@@ -59,7 +72,7 @@ export function Community({ index = "05" }: { index?: string }) {
               tone="lime"
               title="Asian InterVarsity"
               role="Small-group leader"
-              summary="Small-group leader in the campus fellowship."
+              summary="Leads a small group in the Christian campus fellowship."
             />
           </Reveal>
         </div>
@@ -86,7 +99,7 @@ export function Community({ index = "05" }: { index?: string }) {
             title="Toledo Minds"
             role="Chief Operating Officer"
             meta="Nonprofit STEM education. Not actively involved while at college"
-            summary="Ran a week-long STEM camp and a winter reunion serving more than 30 children annually, and handled the operations behind them."
+            summary="Joined a small STEM program for kids and helped expand it. Every year it ran a weeklong camp and a winter reunion for more than 30 children, and most of his work was the operations behind them."
             details={[
               "Helped move the program to the Toledo Main Library",
               "Completed the 501(c)(3) paperwork",

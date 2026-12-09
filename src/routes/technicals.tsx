@@ -251,8 +251,8 @@ function Technicals() {
                 Technicals, <span className="text-gradient">one answer at a time.</span>
               </h1>
               <p className="body-copy mt-5">
-                Build interview recall with focused decks, self-rating, a review queue, and your own
-                questions.
+                Practice with flashcards and quizzes, rate how well you knew each answer, and come
+                back to the ones you missed. You can add your own questions too.
               </p>
             </div>
             <div className="glass min-w-56 rounded-2xl p-4">
@@ -1165,14 +1165,14 @@ function WeakTopics({
               ))}
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
-            {totalAttempts} self-graded answers. Highlighted topics are your weakest - drill them
-            from the review queue. You grade every answer yourself; nothing is scored automatically.
+            {totalAttempts} self-graded answers. Highlighted topics are your weakest, so drill them
+            from the review queue. You grade every answer yourself. Nothing is scored automatically.
           </p>
         </>
       ) : (
         <p className="mt-3 text-sm text-muted-foreground">
           No quiz history yet. Switch a deck to Quiz mode, type your answer, compare it with the
-          model answer, and grade yourself - this tracker then shows which topics need work.
+          model answer, and grade yourself. This tracker then shows which topics need work.
         </p>
       )}
     </div>
@@ -1256,7 +1256,8 @@ function QuizCard({
               Compare with the model answer
             </Button>
             <p className="mt-2 text-sm text-muted-foreground">
-              Write something first - grading yourself against an unseen answer trains recall.
+              Write something first. Answering before you see the model answer is what builds
+              recall.
             </p>
           </div>
         ) : (

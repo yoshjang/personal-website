@@ -24,7 +24,7 @@ const CASES: CaseStudy[] = [
       },
       {
         label: "Action",
-        text: "Built a firm-wide Airtable database with an AI-integrated workflow for enrichment, deduplication, and pipeline exports, plus a personal 10-point scoring screen across Capital IQ, PitchBook, and Grata.",
+        text: "Built a firm-wide Airtable database, used Claude to help enrich and deduplicate records and export the pipeline, and wrote a 10-point scoring screen applied to companies from Capital IQ, PitchBook, and Grata.",
       },
       {
         label: "Output",
@@ -44,19 +44,19 @@ const CASES: CaseStudy[] = [
     steps: [
       {
         label: "Problem",
-        text: "A Midwest venture fund owed more than 40 limited partners clear quarterly reporting while a $70M geospatial analytics portfolio company prepared a strategic sale or capital raise.",
+        text: "A Midwest venture fund needed quarterly reports for more than 40 limited partners while one of its portfolio companies, a $70M geospatial analytics business, prepared for a strategic sale or capital raise.",
       },
       {
         label: "Action",
-        text: "Synthesized board decks, financial results, and company materials into the Q1 and Q2 investor reports covering five portfolio companies, and supported a nine-bank sell-side advisor bake-off with diligence materials and valuation research.",
+        text: "Wrote most of the Q1 and Q2 investor reports from board decks, financials, and company updates across five portfolio companies. Rebuilt the geospatial company's P&L with formulas and supported a nine-bank advisor search with diligence materials and valuation research.",
       },
       {
         label: "Output",
-        text: "Reports distributed to 40+ LPs, three finalist banks presented to the founding partner, and a roughly 50% EBITDA overstatement caught and corrected in an advisor valuation.",
+        text: "Both reports went out to 40+ LPs. He also compared the three finalist banks on buyer reach, valuation views, and fees, and presented that comparison to the founding partner.",
       },
       {
         label: "Result",
-        text: "Decision-ready materials for the founding partner and cleaner numbers in front of potential buyers.",
+        text: "While recalculating EBITDA, he found that one advisor had added back D&A that was never deducted, overstating EBITDA by roughly 50%, and flagged it to the advisor.",
       },
     ],
   },
@@ -68,7 +68,7 @@ const CASES: CaseStudy[] = [
     steps: [
       {
         label: "Problem",
-        text: "Years of solar-cell and battery research produced real technical results, but raised a bigger question: how do technologies like these actually get financed and scaled?",
+        text: "After years of solar-cell and battery research, he kept wondering about something the lab couldn't answer: how technologies like these get financed and scaled.",
       },
       {
         label: "Action",
@@ -76,11 +76,11 @@ const CASES: CaseStudy[] = [
       },
       {
         label: "Output",
-        text: "A coauthored paper, a research poster defended to university faculty and industry mentors, and a working command of the data tools behind market analysis.",
+        text: "A coauthored paper, a research poster presented to university faculty and industry mentors, and hands-on practice turning raw data into figures in R.",
       },
       {
         label: "Result",
-        text: "The question became a direction: M&A and venture analyst seats in Summer 2026, with investment banking recruiting now underway.",
+        text: "That question led to M&A and venture analyst roles in Summer 2026, and now to investment banking recruiting.",
       },
     ],
   },
@@ -98,7 +98,7 @@ export function CaseWork({ index = "02" }: { index?: string }) {
           Three work stories, <span className="text-gradient">problem to result</span>.
         </>
       }
-      lede="What the summer analyst work actually looked like, and where it came from. Client names are anonymized for confidentiality."
+      lede="What he did as a summer analyst, and the research that led him there. Client names are anonymized."
       glowX="20%"
       glowY="20%"
     >

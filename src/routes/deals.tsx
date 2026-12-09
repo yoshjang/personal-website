@@ -146,16 +146,18 @@ function Deals() {
             .includes(q)),
     );
     return [...filtered].sort((a, b) =>
-      sort === "newest"
-        ? b.date.localeCompare(a.date)
-        : (b.sizeM ?? -1) - (a.sizeM ?? -1),
+      sort === "newest" ? b.date.localeCompare(a.date) : (b.sizeM ?? -1) - (a.sizeM ?? -1),
     );
   }, [all, sector, financing, sort, query]);
 
   const stats = useMemo(() => {
     const volume = all.reduce((sum, d) => sum + (d.sizeM ?? 0), 0);
     const priced = all.filter((d) => d.sizeM !== null).length;
-    const latest = all.map((d) => d.date).sort().at(-1) ?? "";
+    const latest =
+      all
+        .map((d) => d.date)
+        .sort()
+        .at(-1) ?? "";
     return { volume, priced, count: all.length, sectors: sectors.length - 1, latest };
   }, [all, sectors.length]);
 
@@ -218,11 +220,30 @@ function Deals() {
             </div>
           </div>
 
-          <div className="intro-item mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" style={{ "--d": "160ms" } as CSSProperties}>
-            <StatCard label="Disclosed volume" value={<CountUp value={stats.volume} format={formatVolume} />} sub={`across ${stats.priced} priced deals`} />
-            <StatCard label="Deals tracked" value={<CountUp value={stats.count} />} sub={`${mine.length} added by me`} />
-            <StatCard label="Sectors" value={<CountUp value={stats.sectors} />} sub={sectors.slice(1).join(", ")} />
-            <StatCard label="Latest entry" value={stats.latest ? formatDate(stats.latest) : "-"} sub="by announced date" />
+          <div
+            className="intro-item mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+            style={{ "--d": "160ms" } as CSSProperties}
+          >
+            <StatCard
+              label="Disclosed volume"
+              value={<CountUp value={stats.volume} format={formatVolume} />}
+              sub={`across ${stats.priced} priced deals`}
+            />
+            <StatCard
+              label="Deals tracked"
+              value={<CountUp value={stats.count} />}
+              sub={`${mine.length} added by me`}
+            />
+            <StatCard
+              label="Sectors"
+              value={<CountUp value={stats.sectors} />}
+              sub={sectors.slice(1).join(", ")}
+            />
+            <StatCard
+              label="Latest entry"
+              value={stats.latest ? formatDate(stats.latest) : "-"}
+              sub="by announced date"
+            />
           </div>
 
           {adding && <AddDealForm onAdd={addDeal} onCancel={() => setAdding(false)} />}
@@ -378,7 +399,8 @@ function AddDealForm({
     setDraft((d) => ({ ...d, [key]: value }));
 
   const valid = draft.name.trim().length > 0 && draft.date.trim().length > 0;
-  const fieldClass = "mt-1.5 h-11 w-full rounded-xl border border-border bg-background px-3 text-sm";
+  const fieldClass =
+    "mt-1.5 h-11 w-full rounded-xl border border-border bg-background px-3 text-sm";
   const labelClass = "block text-sm font-semibold";
 
   return (
@@ -431,9 +453,7 @@ function AddDealForm({
             type="number"
             min="0"
             value={draft.sizeM ?? ""}
-            onChange={(e) =>
-              set("sizeM", e.target.value === "" ? null : Number(e.target.value))
-            }
+            onChange={(e) => set("sizeM", e.target.value === "" ? null : Number(e.target.value))}
             className={fieldClass}
             placeholder="250"
           />
@@ -507,4 +527,4 @@ function AddDealForm({
       </div>
     </section>
   );
-              }
+}
