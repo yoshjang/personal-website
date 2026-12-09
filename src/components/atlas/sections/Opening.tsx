@@ -78,7 +78,7 @@ const SELECTED_EXPERIENCE = [
     org: "Wood Creek Advisors",
     role: "M&A Analyst",
     when: "Summer 2026",
-    line: "Buy-side sourcing and diligence for two lower-middle-market clients; a sourcing workflow the firm adopted.",
+    line: "Buy-side sourcing and diligence for two lower-middle-market clients, plus a sourcing workflow the firm adopted.",
   },
   {
     org: "CoreNetwork Fund",
@@ -142,9 +142,10 @@ export function Opening({
               className="body-copy intro-item mt-6 text-lg sm:text-xl"
               style={{ "--d": "460ms" } as CSSProperties}
             >
-              Duke University student from Toledo, Ohio. B.S. in Statistical Science with a Data
-              Science concentration and a Financial Economics minor, expected May 2029. M&A and
-              venture capital analyst, Summer 2026. Investment banking recruiting for 2028.
+              Duke sophomore from Toledo, Ohio, studying Statistical Science with a Data Science
+              concentration and a Financial Economics minor (expected May 2029). He spent Summer
+              2026 as an M&A analyst and a venture capital analyst, and he is recruiting for 2028
+              investment banking roles.
             </p>
 
             {/* proof points */}
@@ -240,8 +241,8 @@ export function Opening({
               <ViewSwitch view={view} onViewChange={onViewChange} />
               <p className="mt-2.5 max-w-md text-[0.82rem] leading-relaxed text-muted-foreground">
                 {view === "recruiter"
-                  ? "Recruiter view keeps the essentials: case studies, finance experience, skills, and contact. The full story adds the journey, research, community, and life off the clock."
-                  : "The full story adds the journey from Toledo to Duke, the research record, community work, and life off the clock. Recruiter view trims it to the essentials."}
+                  ? "Recruiter view shows the case studies, finance experience, skills, and contact info. Switch to the full story for how he got from Toledo to Duke, his lab research, his community work, and what he does for fun."
+                  : "The full story also covers how he got from Toledo to Duke, his lab research, his community work, and what he does for fun. Recruiter view sticks to work experience and skills."}
               </p>
             </div>
 
@@ -255,8 +256,8 @@ export function Opening({
               </span>
               <span>
                 {view === "recruiter"
-                  ? "Below: the through-line, three case studies, finance experience, skills, and contact"
-                  : "Ten sections below: journey, research, community, finance, and what he does off the clock"}
+                  ? "Scroll for the through-line, three case studies, finance experience, and skills"
+                  : "Scroll for everything, from Toledo and the lab to finance and life outside work"}
               </span>
             </a>
           </div>

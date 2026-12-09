@@ -43,7 +43,8 @@ export const Route = createFileRoute("/")({
       { property: "og:image:height", content: "630" },
       {
         property: "og:image:alt",
-        content: "Joshua Wang - Duke statistical science, M&A and venture analyst work",
+        content:
+          "Joshua Wang, Duke statistical science student and Summer 2026 M&A and venture analyst",
       },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },

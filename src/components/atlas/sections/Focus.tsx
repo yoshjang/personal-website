@@ -28,13 +28,13 @@ const STOPS: Stop[] = [
     id: "finance",
     label: "Finance",
     icon: TrendingUp,
-    text: "A question about how strategy and capital help technologies scale, followed by M&A and venture analyst work.",
+    text: "Lab work made him curious about how companies get funded and grow. That curiosity led to M&A and venture analyst work.",
   },
   {
     id: "community",
     label: "Community",
     icon: HeartHandshake,
-    text: "Toledo Minds, class leadership, and church service, which shaped how he wants to use analytical work.",
+    text: "Toledo Minds, class leadership, and church service, where he learned to own the unglamorous work a group needs done.",
   },
 ];
 
@@ -57,9 +57,10 @@ const NOW = [
   },
   {
     icon: Users,
-    label: "Leading",
+    label: "On campus",
     tone: "lime" as const,
     items: [
+      "Energy Team analyst, Duke Impact Investing Group",
       "VP of Operations, Asian Leadership Initiative",
       "New-Member Committee, Alpha Kappa Psi",
       "Small-group leader, Asian InterVarsity",
@@ -79,7 +80,7 @@ export function Focus({ index = "01" }: { index?: string }) {
           Energy research raised a question about <span className="text-gradient">capital</span>.
         </>
       }
-      lede="Joshua started in labs: solar cells, batteries, cleanrooms. That technical work led to curiosity about how strategy and capital help companies and technologies scale. Community leadership, in Toledo and at Duke, shaped the desire to use analytical work responsibly."
+      lede="Joshua started out in labs, working on solar cells and batteries. Over time he got more interested in what decides whether a company or a technology can grow, and that question pulled him toward finance. Back home, running fundraisers as class president and helping run a STEM camp taught him to make sure the people, the money, and the day-to-day work all came together."
       glowX="10%"
     >
       {/* connected stops */}

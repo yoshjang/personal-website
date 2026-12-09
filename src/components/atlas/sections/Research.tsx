@@ -90,11 +90,11 @@ export function Research({ index = "04" }: { index?: string }) {
       kicker="Research and sustainability"
       title={
         <>
-          Lab to <span className="text-gradient">capital</span>: five research settings, one
-          question.
+          Five research settings, from <span className="text-gradient">cleanrooms</span> to
+          batteries.
         </>
       }
-      lede="Solar cells, batteries, nanofabrication, and one bioinformatics project. Read left to right: the technical work comes first, and the financing question comes out of it."
+      lede="Solar cells, batteries, nanofabrication, and one bioinformatics project, in the order he did them."
       glowX="15%"
       glowY="20%"
     >
@@ -154,8 +154,8 @@ export function Research({ index = "04" }: { index?: string }) {
             <div>
               <p className="mono-label text-lime">Where it leads</p>
               <p className="mt-2 max-w-2xl text-[0.98rem] leading-relaxed text-foreground">
-                Working on solar cells and batteries raised a question about how these technologies
-                get financed and scaled. That question is the thread into the finance work below.
+                Working on solar cells and batteries got him curious about how those technologies
+                get financed and scaled, which is what led to the finance work below.
               </p>
             </div>
           </div>
@@ -233,8 +233,8 @@ export function Research({ index = "04" }: { index?: string }) {
               <h3 className="display-medium text-lg text-foreground">Research poster</h3>
             </div>
             <p className="mt-4 max-w-prose text-[0.95rem] leading-relaxed text-muted-foreground">
-              The SSTP redox-flow battery findings were presented and defended to university
-              chemistry faculty and industry mentors. The poster is available as a PDF.
+              He presented and defended his SSTP redox-flow battery results in front of university
+              chemistry faculty and industry mentors.
             </p>
             <a
               href={LINKS.poster}

@@ -174,7 +174,7 @@ export function Beyond({ index = "07" }: { index?: string }) {
           Concerts, Cowboys, <span className="text-gradient">Greek myths</span>, and chest training.
         </>
       }
-      lede="What Joshua does off the clock. Ten artists seen live, two intramural sports, and a reading list that runs from history to dystopia."
+      lede="He has seen ten artists live, plays intramural basketball and football at Duke, and reads anything from history to dystopian novels."
       glowX="20%"
       glowY="40%"
     >

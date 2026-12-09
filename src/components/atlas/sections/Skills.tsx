@@ -54,8 +54,8 @@ export function Skills({ index = "08" }: { index?: string }) {
       className="prototype-skills"
       index={index}
       kicker="Skills and languages"
-      title="The toolkit, stated plainly."
-      lede="Tools he has used in real work, practices he has repeated, and the two languages he can hold a conversation in."
+      title="What he works with."
+      lede="Tools he has used on real work, the analysis he has done more than once, and the two languages he can hold a conversation in."
       glowX="80%"
       glowY="60%"
     >
@@ -93,8 +93,7 @@ export function Skills({ index = "08" }: { index?: string }) {
               </div>
             </div>
             <p className="max-w-md text-[0.9rem] leading-relaxed text-muted-foreground">
-              The one formal credential listed here. Everything else on this page is described as
-              experience.
+              His one formal credential. Everything else on this page comes from hands-on work.
             </p>
           </div>
         </Reveal>

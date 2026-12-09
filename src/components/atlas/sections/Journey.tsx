@@ -43,7 +43,7 @@ const STOPS: Stop[] = [
     tone: "blue",
     title: "Maumee Valley Country Day School",
     meta: "Through 2025",
-    summary: "Academic record at graduation.",
+    summary: "His record by graduation.",
     details: [
       "1600 SAT",
       "Highest GPA in the school, 4.38",
@@ -62,7 +62,7 @@ const STOPS: Stop[] = [
     title: "Class President",
     meta: "2022 to 2025",
     summary:
-      "Three years of fundraising, event planning, vendor coordination, and class communication.",
+      "Worked with five other student-government officers over three years to raise the money for prom and then put it on.",
     details: [
       "Led fundraisers that raised more than $6,000",
       "Organized Prom for more than 200 students",
@@ -135,7 +135,7 @@ export function Journey({ index = "03" }: { index?: string }) {
       index={index}
       kicker="Selected journey"
       title="Toledo to Durham, in six stops."
-      lede="Competitions, class leadership, and a track captaincy at Maumee Valley Country Day School, then Duke. Open any stop for the record behind it."
+      lede="Competitions, class president, and track captain at Maumee Valley Country Day School, then Duke. Open any stop for the details."
       glowX="90%"
       glowY="30%"
     >
