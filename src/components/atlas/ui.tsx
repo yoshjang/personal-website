@@ -248,7 +248,7 @@ export function LinkButton({
   onClick?: (() => void) | undefined;
 }) {
   const base =
-    "group inline-flex min-h-11 items-center gap-2 rounded-full px-5 text-[0.95rem] font-semibold transition-[background-color,border-color,color,transform,box-shadow] duration-200 active:scale-[0.98]";
+    "group inline-flex min-h-11 items-center gap-2 whitespace-nowrap rounded-full px-5 text-[0.95rem] font-semibold transition-[background-color,border-color,color,transform,box-shadow] duration-200 active:scale-[0.98]";
   const styles = {
     primary:
       "bg-primary text-primary-foreground shadow-[0_10px_30px_-12px] shadow-primary/70 hover:bg-primary-bright hover:text-accent-foreground",
@@ -503,7 +503,7 @@ export function CountUp({
   const { ref, value: current } = useCountUp<HTMLSpanElement>(value, duration);
   const render = format ?? ((v: number) => String(Math.round(v)));
   return (
-    <span ref={ref} className={className}>
+    <span ref={ref} className={cn("tabular-nums", className)}>
       {render(current)}
     </span>
   );

@@ -173,7 +173,7 @@ function Deals() {
   const removeDeal = (id: string) => setMine((m) => m.filter((d) => d.id !== id));
 
   return (
-    <div className="relative min-h-screen">
+    <div className="relative min-h-svh">
       <a
         href="#deal-list"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-lime focus:px-4 focus:py-2"

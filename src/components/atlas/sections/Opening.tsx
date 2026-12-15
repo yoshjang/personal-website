@@ -343,7 +343,7 @@ export function ViewSwitch({
           type="button"
           aria-pressed={view === value}
           onClick={() => onViewChange(value)}
-          className={`min-h-9 rounded-full px-4 text-[0.85rem] font-semibold transition-colors ${
+          className={`min-h-9 whitespace-nowrap rounded-full px-4 text-[0.85rem] font-semibold transition-[color,background-color,transform] active:scale-[0.97] ${
             view === value
               ? "bg-primary text-primary-foreground shadow-[0_8px_22px_-10px] shadow-primary/70"
               : "text-muted-foreground hover:text-foreground"

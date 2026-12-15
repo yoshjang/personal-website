@@ -148,7 +148,7 @@ export function TopNav({ sections, currentPage = "about" }: TopNavProps) {
     >
       <nav
         aria-label="Primary navigation"
-        className="editorial-main-nav glass-strong mx-auto flex max-w-6xl items-center justify-between gap-2 rounded-2xl border border-accent/20 p-1.5 shadow-[0_16px_50px_-24px_rgba(63,189,255,0.65)] sm:rounded-full sm:pl-3"
+        className="editorial-main-nav glass-strong mx-auto flex max-w-6xl items-center justify-between gap-2 rounded-2xl border border-accent/20 p-1.5 shadow-[0_16px_50px_-24px] shadow-primary/40 sm:rounded-full sm:pl-3"
       >
         <a
           href={aboutActive ? "#top" : "/"}
