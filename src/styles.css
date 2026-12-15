@@ -1133,7 +1133,7 @@
 .prototype-word-field li:hover p:first-child {
   color: #003087;
   -webkit-text-stroke-color: #003087;
-  filter: drop-shadow(0 0 22px rgb(200 255 56 / 35%));
+  filter: drop-shadow(0 0 22px color-mix(in oklab, var(--color-primary) 30%, transparent));
 }
 
 .prototype-word-field p:last-child { display: none; }
@@ -1333,8 +1333,8 @@
   pointer-events: none;
   color: var(--color-primary);
   opacity: 0.32;
-  mask-image: linear-gradient(to bottom, black 55%, transparent 96%);
-  -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent 96%);
+  mask-image: linear-gradient(to bottom, black 55%, rgb(0 0 0 / 0.97) 59.5%, rgb(0 0 0 / 0.89) 64%, rgb(0 0 0 / 0.76) 69%, rgb(0 0 0 / 0.6) 73.5%, rgb(0 0 0 / 0.43) 78%, rgb(0 0 0 / 0.27) 82.5%, rgb(0 0 0 / 0.14) 87%, rgb(0 0 0 / 0.05) 91.5%, transparent 96%);
+  -webkit-mask-image: linear-gradient(to bottom, black 55%, rgb(0 0 0 / 0.97) 59.5%, rgb(0 0 0 / 0.89) 64%, rgb(0 0 0 / 0.76) 69%, rgb(0 0 0 / 0.6) 73.5%, rgb(0 0 0 / 0.43) 78%, rgb(0 0 0 / 0.27) 82.5%, rgb(0 0 0 / 0.14) 87%, rgb(0 0 0 / 0.05) 91.5%, transparent 96%);
 }
 
 /* Stronger reveal variant: bigger travel with a slight tilt. */
@@ -1552,4 +1552,50 @@ html[data-navigated] .site-header.intro-item {
   .rate-in > * {
     animation: none;
   }
+}
+
+/* ---------- Polish pass (design-tip videos, Dec 2026) ---------- */
+
+/* Frosted sticky header: content used to scroll visibly underneath the
+   transparent nav. The blur lives on the full-width header so the bar
+   reads as one surface, and its bottom edge fades on an eased curve. */
+.editorial-site > header.site-header {
+  top: 0;
+  padding-top: 0.85rem;
+  padding-bottom: 0.35rem;
+  background: color-mix(in oklab, var(--color-background) 78%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  backdrop-filter: blur(16px) saturate(1.2);
+}
+
+/* Floating Recruiter / Full story switch: give it its own frosted pill so
+   "Full story" no longer sits directly on top of body copy. */
+@media (min-width: 640px) {
+  .editorial-site .view-switch-float > .glass {
+    border: 1px solid color-mix(in oklab, var(--color-primary) 18%, transparent);
+    border-radius: 9999px;
+    background: color-mix(in oklab, var(--color-surface-raised) 82%, transparent);
+    -webkit-backdrop-filter: blur(14px) saturate(1.2);
+    backdrop-filter: blur(14px) saturate(1.2);
+    box-shadow: 0 14px 34px -18px color-mix(in oklab, var(--color-primary) 45%, transparent);
+  }
+}
+
+/* Slashed zeros in monospace labels and code, so 0 never reads as O. */
+.font-mono,
+.mono-label,
+code,
+kbd,
+pre {
+  font-feature-settings: "zero" 1;
+}
+
+/* Large display headings: avoid widows and ragged last lines. */
+.editorial-site h1,
+.editorial-site h2 {
+  text-wrap: balance;
+}
+
+.editorial-site p {
+  text-wrap: pretty;
 }

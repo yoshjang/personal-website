@@ -87,7 +87,7 @@ export const Route = createFileRoute("/markets")({
 
 function Markets() {
   return (
-    <div className="relative min-h-screen">
+    <div className="relative min-h-svh">
       <a
         href="#market-snapshot"
         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-lime focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-lime-foreground"

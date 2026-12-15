@@ -90,7 +90,7 @@ function Index() {
   const full = view === "full";
 
   return (
-    <div className="editorial-site relative min-h-screen">
+    <div className="editorial-site relative min-h-svh">
       <SkipLink />
       <Backdrop />
       <Spotlight />
@@ -114,7 +114,7 @@ function Index() {
 
       <Footer sections={visible} />
 
-      <div className="mt-8 flex justify-center px-4 sm:fixed sm:bottom-5 sm:right-5 sm:z-40 sm:mt-0 sm:block sm:px-0 print:hidden">
+      <div className="view-switch-float mt-8 flex justify-center px-4 sm:fixed sm:bottom-5 sm:right-5 sm:z-40 sm:mt-0 sm:block sm:px-0 print:hidden">
         <ViewSwitch view={view} onViewChange={chooseView} />
       </div>
     </div>
