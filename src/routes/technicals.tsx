@@ -179,13 +179,12 @@ export const Route = createFileRoute("/technicals")({
   component: Technicals,
   head: () => ({
     meta: [
-      { title: "Investment Banking Technicals | Joshua Wang" },
+      { title: "Finance Technicals | Joshua Wang" },
       {
         name: "description",
-        content:
-          "A personalized, interactive question bank for investment banking interview practice.",
+        content: "A personalized, interactive question bank for finance interview practice.",
       },
-      { property: "og:title", content: "Investment Banking Technicals | Joshua Wang" },
+      { property: "og:title", content: "Finance Technicals | Joshua Wang" },
       {
         property: "og:description",
         content:
@@ -243,7 +242,7 @@ function Technicals() {
         <section id="study-bank" aria-labelledby="technicals-title">
           <div className="intro-item flex flex-col gap-6 border-b border-border/70 pb-8 lg:flex-row lg:items-end lg:justify-between">
             <div>
-              <p className="mono-label text-accent">Investment banking interview prep</p>
+              <p className="mono-label text-accent">Finance interview prep</p>
               <h1
                 id="technicals-title"
                 className="display mt-4 max-w-4xl text-5xl sm:text-6xl lg:text-7xl"
@@ -859,7 +858,7 @@ function PersonalQuestions({
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "ib-technicals-backup.json";
+    a.download = "finance-technicals-backup.json";
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -889,7 +888,7 @@ function PersonalQuestions({
             },
       );
     } catch {
-      window.alert("That file is not a valid IB Technicals backup. Nothing was changed.");
+      window.alert("That file is not a valid Finance Technicals backup. Nothing was changed.");
     } finally {
       if (fileRef.current) fileRef.current.value = "";
     }

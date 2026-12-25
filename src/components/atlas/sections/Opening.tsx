@@ -145,7 +145,7 @@ export function Opening({
               Duke sophomore from Toledo, Ohio, studying Statistical Science with a Data Science
               concentration and a Financial Economics minor (expected May 2029). He spent Summer
               2026 as an M&A analyst and a venture capital analyst, and he is recruiting for 2028
-              investment banking roles.
+              finance and investing roles.
             </p>
 
             {/* proof points */}

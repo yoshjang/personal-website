@@ -80,7 +80,7 @@ const CASES: CaseStudy[] = [
       },
       {
         label: "Result",
-        text: "That question led to M&A and venture analyst roles in Summer 2026, and now to investment banking recruiting.",
+        text: "That question led to M&A and venture analyst roles in Summer 2026, and now to recruiting for finance and investing roles.",
       },
     ],
   },

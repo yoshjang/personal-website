@@ -240,7 +240,7 @@ export function TopNav({ sections, currentPage = "about" }: TopNavProps) {
           >
             {currentPage === "technicals" ? <ActivePill /> : null}
             <span className="sm:hidden">Technicals</span>
-            <span className="hidden sm:inline">IB Technicals</span>
+            <span className="hidden sm:inline">Finance Technicals</span>
           </Link>
           <Link
             to="/deals"
